@@ -1,0 +1,150 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #e7e4dc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Inter", sans-serif;
+      color: #161514;
+    }
+
+    .frame-chrome {
+      position: absolute;
+      inset: 54px 72px;
+      border: 1px solid rgba(22, 21, 20, 0.14);
+      pointer-events: none;
+    }
+
+    .chrome-top {
+      position: absolute;
+      top: 20px;
+      left: 72px;
+      right: 72px;
+      display: flex;
+      justify-content: space-between;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6e6a5f;
+    }
+
+    .hook-wrap {
+      width: 1520px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hook-kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #bd1118;
+      text-transform: uppercase;
+    }
+
+    .hook-line {
+      font-family: "Inter", sans-serif;
+      font-size: 128px;
+      font-weight: 800;
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+      color: #161514;
+    }
+
+    .hook-line-2 {
+      display: flex;
+      align-items: baseline;
+      gap: 28px;
+    }
+
+    .hook-italic {
+      isolation: isolate;
+      position: relative;
+      display: inline-block;
+      padding: 0 20px;
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 148px;
+      color: var(--accent, #1048ef);
+      letter-spacing: -0.02em;
+    }
+
+    .hl-bar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 12px;
+      height: 44px;
+      background: #f7c41f;
+      z-index: -1;
+      border-radius: 6px;
+      transform-origin: left center;
+    }
+
+    .hook-rule-svg {
+      width: 1520px;
+      height: 24px;
+    }
+
+    .hook-rule-path {
+      fill: none;
+      stroke: #161514;
+      stroke-width: 2.5;
+      stroke-dasharray: 100 120;
+      stroke-dashoffset: 110;
+    }
+
+    .hook-sub {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #4f4b42;
+      letter-spacing: 0.04em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-hook" data-width="1920" data-height="1080">
+    <div class="frame-chrome" data-layout-ignore></div>
+    <div class="chrome-top" data-layout-ignore>
+      <span>KUNJ SODHI // SHOWREEL 2026</span>
+      <span>HYPERFRAMES ENGINE</span>
+    </div>
+
+    <div class="hook-wrap">
+      <div id="hook-kicker" class="hook-kicker">01 · PROLOGUE — CODE &amp; CINEMA</div>
+      <div id="hook-l1" class="hook-line">CODE HAS LOGIC.</div>
+      <div id="hook-l2" class="hook-line hook-line-2">
+        <span>EDITING HAS</span>
+        <span class="hook-italic">
+          <span id="hook-hl" class="hl-bar"></span>
+          timing.
+        </span>
+      </div>
+      <svg class="hook-rule-svg" viewBox="0 0 1520 24" aria-hidden="true">
+        <path id="hook-rule" class="hook-rule-path" pathLength="100" d="M 0 12 L 1520 12" />
+      </svg>
+      <div id="hook-sub" class="hook-sub">
+        AI ENGINEERING · INTERACTIVE INTERFACES · 4K COLOR &amp; PACING
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-kicker", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 0.08);
+    tl.fromTo("#hook-l1", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.22);
+    tl.fromTo("#hook-l2", { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.48, ease: "expo.out" }, 0.38);
+    tl.fromTo("#hook-hl", { scaleX: 0 }, { scaleX: 1, duration: 0.42, ease: "power3.out" }, 0.72);
+    tl.fromTo("#hook-rule", { strokeDashoffset: 110 }, { strokeDashoffset: 0, duration: 0.55, ease: "power3.out", autoRound: false }, 0.85);
+    tl.fromTo("#hook-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 1.05);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-hook"] = tl;
+  </script>
+</template>

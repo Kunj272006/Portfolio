@@ -1,0 +1,84 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #e7e4dc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #161514;
+      font-family: "Inter", sans-serif;
+    }
+
+    .end-box {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .end-stamp {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #bd1118;
+      border: 3px solid #bd1118;
+      padding: 8px 24px;
+      border-radius: 8px;
+      text-transform: uppercase;
+    }
+
+    .end-mark {
+      font-family: "Inter", sans-serif;
+      font-size: 164px;
+      font-weight: 900;
+      letter-spacing: -0.05em;
+      line-height: 0.9;
+    }
+
+    .end-mark span {
+      color: var(--accent, #1048ef);
+    }
+
+    .end-sub {
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+      font-size: 56px;
+    }
+
+    .end-cta {
+      margin-top: 12px;
+      background: var(--accent, #1048ef);
+      color: #ffffff;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      padding: 18px 38px;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-end" data-width="1920" data-height="1080">
+    <div class="end-box">
+      <div id="end-stamp" class="end-stamp">FROM SCRATCH · 2026</div>
+      <div id="end-mark" class="end-mark">KUNJ<span>.</span></div>
+      <div id="end-sub" class="end-sub">build · cut · ship</div>
+      <div id="end-cta" class="end-cta">kunjsodhi1@gmail.com</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#root", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 0);
+    tl.fromTo("#end-stamp", { opacity: 0, scale: 1.25, rotation: -12 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.3, ease: "back.out(1.6)" }, 0.08);
+    tl.fromTo("#end-mark", { opacity: 0, y: 36, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 0.14);
+    tl.fromTo("#end-sub", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.34, ease: "power4.out" }, 0.22);
+    tl.fromTo("#end-cta", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.34, ease: "expo.out" }, 0.34);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-end"] = tl;
+  </script>
+</template>

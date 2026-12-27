@@ -1,0 +1,146 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[{"id":"accent","type":"color","label":"Accent Cobalt","default":"#1048ef"},{"id":"headline","type":"string","label":"Hero Hook","default":"EDITING HAS TIMING."}]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Kunj Sodhi — HyperFrames Kinetic Reel</title>
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --paper: #e7e4dc;
+        --sheet: #f6f3ec;
+        --obsidian: #0e0f13;
+        --ink: #161514;
+        --ink-muted: #6e6a5f;
+        --accent: #1048ef;
+        --yellow: #f7c41f;
+        --red: #d2141c;
+        --font-sans: "Inter", sans-serif;
+        --font-serif: "Playfair Display", serif;
+        --font-mono: "IBM Plex Mono", monospace;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--font-sans);
+      }
+
+      #kunj-reel {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--paper);
+      }
+
+      .scene-host {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="kunj-reel"
+      data-composition-id="kunj-reel"
+      data-start="0"
+      data-duration="12"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="scene-hook"
+        class="scene-host clip"
+        data-track-kind="graphics"
+        data-composition-id="scene-hook"
+        data-composition-src="compositions/hook.html"
+        data-start="0"
+        data-duration="3.2"
+        data-track-index="0"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1"
+      ></div>
+
+      <div
+        id="scene-studio"
+        class="scene-host clip"
+        data-track-kind="graphics"
+        data-composition-id="scene-studio"
+        data-composition-src="compositions/studio.html"
+        data-start="3.0"
+        data-duration="3.6"
+        data-track-index="0"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 2"
+      ></div>
+
+      <div
+        id="scene-builds"
+        class="scene-host clip"
+        data-track-kind="graphics"
+        data-composition-id="scene-builds"
+        data-composition-src="compositions/builds.html"
+        data-start="6.4"
+        data-duration="3.1"
+        data-track-index="0"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 3"
+      ></div>
+
+      <div
+        id="scene-end"
+        class="scene-host clip"
+        data-track-kind="graphics"
+        data-composition-id="scene-end"
+        data-composition-src="compositions/end.html"
+        data-start="9.4"
+        data-duration="2.6"
+        data-track-index="0"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 4"
+      ></div>
+
+      <div
+        id="scene-wipe"
+        class="scene-host clip"
+        data-track-kind="graphics"
+        data-composition-id="scene-wipe"
+        data-composition-src="compositions/wipe.html"
+        data-start="2.65"
+        data-duration="0.7"
+        data-track-index="1"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 10"
+      ></div>
+    </div>
+
+    <script>
+      const rootTl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["kunj-reel"] = rootTl;
+    </script>
+  </body>
+</html>

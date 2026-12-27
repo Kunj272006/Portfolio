@@ -10,6 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+out
+.hyperframes
 *.local
 scratch/
 aryan_exact.css

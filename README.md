@@ -2,28 +2,23 @@
 
 > **AI Engineering · Full-Stack Development · Creative Video Editing**
 
-A high-performance, cinematic personal portfolio built for **Kunj Sodhi**, featuring interactive 3D chapter frames, an eye-tracking character gaze engine, live project simulations, and a DaVinci Resolve-inspired studio monitor.
+A high-performance, cinematic personal portfolio built for **Kunj Sodhi**, featuring archival paper layouts, 35mm filmstrip project previews, live simulations, and a dual-engine Remotion & HyperFrames motion studio.
 
 ---
 
 ## ⚡ Highlights & Features
 
-- **Dark Cinematic Studio Aesthetic**: Deep Obsidian canvas (`#090A0D`), Electric Cobalt, Warm Amber accents, and 35mm film grain texture.
-- **Dynamic Eye-Tracking Engine**: Standalone illustrated portrait with an isolated eye gaze engine where only the pupils glide across the lenses to track the user's cursor with real-time degree telemetry.
-- **3D Story Chapter Transitions**: Sections structured into immersive 3D chapters (*Act 01: Perspective*, *Act 02: Verified Builds*, *Act 03: Toolkit*, *Act 04: The Timeline & Reel*, *Act 05: Diagnostics*, *Act 06: Transmission Dossier*).
-- **Interactive Project Sandboxes**:
-  - **MediTriage AI**: Interactive clinical triage simulator with live condition switches and vital telemetry.
-  - **RideHub**: Interactive cab aggregator comparison simulator with dynamic surge, price, and ETA calculations.
-- **DaVinci Resolve Studio Monitor**: Studio video editing preview monitor with live timecode, active audio VU meters, and interactive LUT switcher (Rec.709, LOG Raw, Kodachrome).
-- **Continuous Kinetic Marquees**: Dual ambient ribbons with zero seam clipping.
+- **Archival Editorial Studio Aesthetic**: Warm archival paper (`#e7e4dc`), cotton sheets (`#f6f3ec`), electric cobalt (`#1048ef`), canary yellow (`#f7c41f`), crimson rubber stamps (`#c4121a`), torn paper transitions, and 35mm film grain texture.
+- **GSAP + Lenis Scroll Choreography**: Momentum smooth scrolling synchronized with ScrollTrigger chapter transitions, animated highlighter brush sweeps, hand-drawn SVG evidence strings, and a fixed NLE timeline scrub bar.
+- **35mm Filmstrip Light Table & Manila Case Files**: Interactive filmstrip frame switcher with project sandboxes (**MediTriage AI** live simulator, **True North Drip** archive toggle, **RideHub** mobility comparator) and slide-up Manila Case File dossiers.
+- **Dual Motion Engine Lab (`Remotion` + `HyperFrames`)**: Live 60 FPS `@remotion/player` showreel with real-time DaVinci LUT props (`LOG RAW`, `Rec.709 Master`, `Kodachrome 64`) paired with an interactive `@hyperframes/player` deterministic HTML/GSAP composition.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Core**: Vanilla JavaScript (ES6+), Semantic HTML5
-- **Styling**: Modular Modern CSS (CSS Grid, Flexbox, Custom Properties, Glassmorphism)
-- **Tooling**: [Vite](https://vitejs.dev/)
+- **Core**: React 19, TypeScript, Vite
+- **Motion & Video**: [GSAP](https://gsap.com/), [Lenis](https://lenis.darkroom.engineering/), [Remotion](https://www.remotion.dev/) (`@remotion/player`), [HyperFrames](https://github.com/heygen-com/hyperframes) (`@hyperframes/player`)
 - **Typography**: Instrument Serif, Newsreader, Libre Franklin, IBM Plex Mono, Permanent Marker
 
 ---
@@ -32,32 +27,29 @@ A high-performance, cinematic personal portfolio built for **Kunj Sodhi**, featu
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- `npm` or `pnpm`
+- [Node.js](https://nodejs.org/) (v20 or higher recommended)
+- `npm`
 
-### Installation
+### Installation & Commands
 
 ```bash
-# Clone the repository
-git clone https://github.com/Kunj272006/Portfolio.git
-
-# Navigate to project directory
-cd Portfolio
-
 # Install dependencies
 npm install
 
 # Start local development server
 npm run dev
+
+# Typecheck & build production bundle
+npm run typecheck && npm run build
+
+# Open Remotion Studio or render MP4
+npm run remotion:studio
+npm run remotion:render
+
+# Verify or preview HyperFrames composition
+npm run hyperframes:check
+npm run hyperframes:preview
 ```
-
-### Production Build
-
-```bash
-npm run build
-```
-
-The output bundle will be generated in `dist/`.
 
 ---
 
