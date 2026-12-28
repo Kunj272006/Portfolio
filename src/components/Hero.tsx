@@ -90,7 +90,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
                     <span className="mono">01</span> AI triage &amp; Gemini systems
                   </li>
                   <li>
-                    <span className="mono">02</span> 60fps React + Remotion
+                    <span className="mono">02</span> 60fps React + GSAP
                   </li>
                   <li>
                     <span className="mono">03</span> DaVinci 4K timelines

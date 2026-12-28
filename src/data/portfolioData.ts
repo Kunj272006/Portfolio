@@ -107,7 +107,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/assets/ridehub-logo.png',
     liveUrl: 'https://ridehub-teal.vercel.app',
     liveLabel: 'Launch Mobility App ↗',
-    repoUrl: 'https://github.com/Kunj272006/RideHub',
+    repoUrl: 'https://github.com/Kunj272006/ridehub',
     stack: ['React', 'TypeScript', 'Leaflet Maps', 'Supabase & RLS', 'State Machines'],
     architecture:
       'Synchronizes geospatial map markers, real-time vehicle availability filters, and transparent surge/hourly pricing calculations inside a zero-friction booking state machine.',
@@ -201,7 +201,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'TypeScript',
       'Vite',
       'GSAP & Lenis',
-      'Remotion & HyperFrames',
+      'Web Motion & SVG Physics',
       'Supabase & PostgreSQL',
       'Tailwind CSS',
       'Web Audio API',
@@ -217,7 +217,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'DaVinci Resolve Studio',
       'Color Grading & Film LUTs',
       'Sound Foley Design',
-      'Diffusion AI Video',
+      'Commercial Pacing & Rhythm',
       'Kinetic Motion VFX',
     ],
   },
@@ -258,7 +258,7 @@ export const HUMOR_CARDS = [
 
 export const COMPANION_QUOTES = [
   'Part engineer. Part editor. Full-time debugging my life.',
-  'Built with GSAP, Lenis, Remotion & HyperFrames.',
+  'Built with React, TypeScript, GSAP & Lenis.',
   'Build it. Break it. Debug it. Make it better. Repeat.',
   'Code has logic. Editing has timing.',
   'Ideas: Too many open tabs.',

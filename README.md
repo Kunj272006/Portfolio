@@ -2,7 +2,7 @@
 
 > **AI Engineering · Full-Stack Development · Creative Video Editing**
 
-A high-performance, cinematic personal portfolio built for **Kunj Sodhi**, featuring archival paper layouts, 35mm filmstrip project previews, live simulations, and a dual-engine Remotion & HyperFrames motion studio.
+A high-performance, cinematic personal portfolio built for **Kunj Sodhi**, featuring archival paper layouts, 35mm filmstrip project previews, live simulations, and an interactive DaVinci Resolve studio console.
 
 ---
 
@@ -11,14 +11,14 @@ A high-performance, cinematic personal portfolio built for **Kunj Sodhi**, featu
 - **Archival Editorial Studio Aesthetic**: Warm archival paper (`#e7e4dc`), cotton sheets (`#f6f3ec`), electric cobalt (`#1048ef`), canary yellow (`#f7c41f`), crimson rubber stamps (`#c4121a`), torn paper transitions, and 35mm film grain texture.
 - **GSAP + Lenis Scroll Choreography**: Momentum smooth scrolling synchronized with ScrollTrigger chapter transitions, animated highlighter brush sweeps, hand-drawn SVG evidence strings, and a fixed NLE timeline scrub bar.
 - **35mm Filmstrip Light Table & Manila Case Files**: Interactive filmstrip frame switcher with project sandboxes (**MediTriage AI** live simulator, **True North Drip** archive toggle, **RideHub** mobility comparator) and slide-up Manila Case File dossiers.
-- **Dual Motion Engine Lab (`Remotion` + `HyperFrames`)**: Live 60 FPS `@remotion/player` showreel with real-time DaVinci LUT props (`LOG RAW`, `Rec.709 Master`, `Kodachrome 64`) paired with an interactive `@hyperframes/player` deterministic HTML/GSAP composition.
+- **DaVinci Resolve Studio Console**: Interactive post-production hardware console exploring live color node trees (`S-Log3 Flat`, `Rec.709 Master`, `Kodak 2383 Film`), RGB parade scopes, magnetic timeline cuts, and Fairlight audio stems—linking directly to real video reels.
 
 ---
 
 ## 🛠️ Tech Stack
 
 - **Core**: React 19, TypeScript, Vite
-- **Motion & Video**: [GSAP](https://gsap.com/), [Lenis](https://lenis.darkroom.engineering/), [Remotion](https://www.remotion.dev/) (`@remotion/player`), [HyperFrames](https://github.com/heygen-com/hyperframes) (`@hyperframes/player`)
+- **Motion & Interaction**: [GSAP](https://gsap.com/), [Lenis](https://lenis.darkroom.engineering/), Web Audio API
 - **Typography**: Instrument Serif, Newsreader, Libre Franklin, IBM Plex Mono, Permanent Marker
 
 ---
